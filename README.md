@@ -1,340 +1,182 @@
 <div align="center">
-  
-# 👋 Hello, I'm Bilal Subhani
-### Full-Stack Developer | Enterprise Solutions Architect | Mentor
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Building+Enterprise+Web+Applications;Full-Stack+Developer;NestJS+%26+Next.js+Enthusiast;Always+Learning+New+Technologies" alt="Typing SVG" />
+# Hi, I'm Bilal Subhani 👋
+### Full-Stack Software Engineer · Team Lead
 
-</div>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Building+Systems+That+Hold+Up+Under+Load;Go+%7C+Python+%7C+TypeScript;Real-Time+Voice+AI+%26+LLMs;Team+Lead+%26+Mentor" alt="Typing SVG" />
 
----
-
-## 🎯 Quick Overview
-
-<div align="center">
-
-| 💼 **Experience** | 🏆 **Specialization** | 🌟 **Focus** | 📍 **Location** |
-|:-----------------:|:----------------------:|:------------:|:----------------:|
-| Full-Stack Dev | Enterprise Solutions | Mentoring | Lahore, Pakistan |
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/bilal-subhani)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bilalsubhanii@outlook.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://bilalsubhani.com)
 
 </div>
 
 ---
 
-## 🚀 About Me
+## About Me
 
-<div align="center">
-  <table>
+Full-stack engineer with 2+ years of experience, based in **Lahore, Pakistan** and open to remote work. I care about making web apps **hold up under real load**. I lead a team of developers, own architecture and production systems, and enjoy the parts of engineering most people avoid: queues, connection pools, concurrency and getting more out of the same hardware.
+
+<table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-**🔭 Currently Working On:**
-- Building enterprise-level dashboards and web applications
-- Developing scalable solutions with Next.js and NestJS
-- Creating backend architectures
-
-**🤝 Looking for Help With:**
-- Advanced NestJS patterns and microservices
-- Next.js optimization and performance tuning
-- Full-stack architecture best practices
+**What I work on**
+- Multi-tenant SaaS platforms and high-traffic backends
+- Real-time voice AI: SIP, telephony and speech pipelines
+- Self-hosting and fine-tuning speech (TTS) models
+- RAG chatbots, LLM integrations and MCP servers
+- Event-driven systems with message queues and caching
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-**🌱 Currently Learning:**
-- Docker containerization and orchestration
-- DevOps practices and automation
-- CI/CD pipeline optimization
-
-**💬 Ask Me About:**
-- Data Structures & Algorithms
-- Database design and optimization
-- Angular development patterns
+**Ask me about**
+- Scaling APIs and databases on modest hardware
+- Message queues, background jobs and microservices
+- Go and Python for high-throughput services
+- Next.js, React and Angular frontends
+- Testing, migrations and engineering practices
 
 </td>
 </tr>
 </table>
 
-**⚡ Fun Fact:** I enjoy mentoring beginners and helping them simplify programming concepts through practical examples.
-
-</div>
-
-## 🌐 Connect With Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/bilal-subhani)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bilalsubhanii@outlook.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://bilalsubhani.netlify.app/)
-
-</div>
+Outside of code, I've trained 10+ junior developers, run 50+ technical interviews, and enjoy explaining programming concepts through practical examples.
 
 ---
 
-## 📊 Weekly Development Breakdown
+## Engineering Highlights
 
-<div align="center">
-
-```
- TypeScript   42 hrs 38 mins  ██████████████████████░░   85.3%
-MySQL         3 hrs 25 mins  ███░░░░░░░░░░░░░░░░░░░░░   6.8%
-Docker        1 hr 35 mins   █░░░░░░░░░░░░░░░░░░░░░░░   3.2%
-Go Lang       1 hr 35 mins   █░░░░░░░░░░░░░░░░░░░░░░░   3.2%
-Python          47 mins      ░░░░░░░░░░░░░░░░░░░░░░░░   1.6%
-
-```
-
-</div>
+- Scaled a real-time voice system **from 20 to 250 concurrent calls** on the same server
+- Rebuilt an intake pipeline around message queues: **from failing at 50 req/s to handling 16,000 req/s bursts**
+- Cut report load times **from 20+ seconds to 250 ms**
+- Reduced database connections under load **from 130 to 40** with pooling and caching
+- Self-hosted and fine-tuned a TTS model, **cutting third-party speech costs by 70%**
+- Built a Go service from scratch that serves 500+ users on **under 5% of a shared server**
+- Led a **MySQL → PostgreSQL** migration and introduced versioned migrations and automated testing
+- Designed and published **4+ open-source npm packages**
 
 ---
 
-## 🎯 Current Goals & Learning Path
+## Tech Stack
 
-<div align="center">
-
-### 🚀 2024-2025 Learning Objectives
-
-| Goal | Progress | Target Date |
-|------|----------|-------------|
-| 🐳 Master Docker & Containerization | █░░░░░░░░ 10% | Q3 2025 |
-| 🔧 DevOps Practices & CI/CD Pipelines | ░░░░░░░░░ 8% | Q3 2025 |
-| 🐹 Go Programming Language | ░░░░░░░░░ 3% | Q3 2025 |
-| 🚀 Advanced NestJS Patterns | ████░░░░░ 40% | Q2 2025 |
-
-### 🌱 Currently Exploring
-![Docker](https://img.shields.io/badge/Docker-0db7ed?style=for-the-badge&logo=docker&logoColor=white)
+**Languages**<br/>
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-
-</div>
-
----
-
-## 💼 Professional Highlights
-
-<div align="center">
-
-```
-const bilalSubhani = {
-    role: "Full-Stack Developer",
-    experience: "Enterprise Solutions",
-    specialties: ["Next.js", "NestJS", "Angular", "MongoDB"],
-    currentFocus: "Building scalable web applications",
-    mentoring: "Helping developers grow",
-    location: "Lahore, Pakistan",
-    
-    getSkillLevel: (skill) => {
-        const skills = {
-            "JavaScript/TypeScript": "Intermediate",
-            "React/Next.js": "Intermediate",
-            "Angular": "Intermediate",
-            "NestJS/Node.js": "Intermediate",
-            "Databases": "Intermediate",
-            "DevOps": "Beginner"
-        };
-        return skills[skill] || "Learning";
-    }
-};
-```
-
-</div>
-
----
-
-## 💻 Tech Stack
-
-<div align="center">
-
-### 🔤 Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-
-
-### ⚛️ Frontend Development
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)
-![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
-
-![Context API](https://img.shields.io/badge/Context_API-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![RxJS](https://img.shields.io/badge/RxJS-B7178C?style=for-the-badge&logo=reactivex&logoColor=white)
-
-
-### 🔙 Backend Development
+**Backend**<br/>
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge&logo=api&logoColor=white)
+![Celery](https://img.shields.io/badge/Celery-37814A?style=for-the-badge&logo=celery&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge&logo=openapiinitiative&logoColor=white)
+![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
+![SSE](https://img.shields.io/badge/SSE-555555?style=for-the-badge)
+![Webhooks](https://img.shields.io/badge/Webhooks-C73A63?style=for-the-badge)
+![Microservices](https://img.shields.io/badge/Microservices-6E40C9?style=for-the-badge)
+![MCP](https://img.shields.io/badge/MCP_Servers-000000?style=for-the-badge&logo=anthropic&logoColor=white)
 
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=JSON%20web%20tokens&logoColor=white)
-![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socket.io&logoColor=white)
-
-
-### 🗄️ Databases
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Microsoft SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=firebase&logoColor=white)
-
-
-### 🎨 Design & Styling
+**Frontend**<br/>
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![Zustand](https://img.shields.io/badge/Zustand-443E38?style=for-the-badge)
+![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white)
+![Radix UI](https://img.shields.io/badge/Radix_UI-161618?style=for-the-badge&logo=radixui&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Chart.js](https://img.shields.io/badge/Chart.js-F5788D?style=for-the-badge&logo=chart.js&logoColor=white)
-![Less](https://img.shields.io/badge/Less-2B4C80?style=for-the-badge&logo=less&logoColor=white)
 
+**Databases & Messaging**<br/>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Valkey](https://img.shields.io/badge/Valkey-2A5ADA?style=for-the-badge)
+![PgBouncer](https://img.shields.io/badge/PgBouncer-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
+![CDC](https://img.shields.io/badge/Change_Data_Capture-4B5563?style=for-the-badge)
 
-### ☁️ Cloud & Deployment
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+**Voice & AI**<br/>
+![Asterisk](https://img.shields.io/badge/Asterisk-F68F1E?style=for-the-badge&logo=asterisk&logoColor=white)
+![OpenSIPS](https://img.shields.io/badge/OpenSIPS-1D4E89?style=for-the-badge)
+![SIP](https://img.shields.io/badge/SIP-0F766E?style=for-the-badge)
+![LiveKit](https://img.shields.io/badge/LiveKit-1F1F1F?style=for-the-badge)
+![VICIdial](https://img.shields.io/badge/VICIdial-2E7D32?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/LLMs-412991?style=for-the-badge&logo=openai&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge)
+![TTS](https://img.shields.io/badge/Self--Hosted_TTS-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Fine-Tuning](https://img.shields.io/badge/Model_Fine--Tuning-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+
+**Testing & DevOps**<br/>
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-0db7ed?style=for-the-badge&logo=docker&logoColor=white)
-![Apache](https://img.shields.io/badge/Apache-D42029?style=for-the-badge&logo=apache&logoColor=white)
-
-
-### 🛠️ Tools & Technologies
-![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Gunicorn](https://img.shields.io/badge/Gunicorn-499848?style=for-the-badge&logo=gunicorn&logoColor=white)
+![Sentry](https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![GitLab CI](https://img.shields.io/badge/GitLab_CI-181717?style=for-the-badge&logo=gitlab&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
 
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
-![NPM](https://img.shields.io/badge/NPM-CB3837?style=for-the-badge&logo=npm&logoColor=white)
-![Nodemon](https://img.shields.io/badge/Nodemon-76D04B?style=for-the-badge&logo=nodemon&logoColor=white)
-
-
-### 📊 Data Science & Analytics
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=matplotlib&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
-
-
-### 🛍️ E-commerce
+**E-commerce**<br/>
 ![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white)
-![Shopify Polaris](https://img.shields.io/badge/Shopify_Polaris-7AB55C?style=for-the-badge&logo=shopify&logoColor=white)
 ![Liquid](https://img.shields.io/badge/Liquid-7AB55C?style=for-the-badge&logo=shopify&logoColor=white)
+![Polaris](https://img.shields.io/badge/Polaris-7AB55C?style=for-the-badge&logo=shopify&logoColor=white)
 ![Remix](https://img.shields.io/badge/Remix-000000?style=for-the-badge&logo=remix&logoColor=white)
 
-</div>
+---
+
+## Currently
+
+| Working on | Exploring |
+|:-----------|:----------|
+| Moving speech-to-text, voice detection and barge-in onto self-hosted models | Deeper speech-model fine-tuning |
+| Scaling event-driven backends with Go and RabbitMQ | Observability with Prometheus & Grafana |
+| Building MCP servers so AI agents can act on real systems | Container orchestration & CI/CD automation |
 
 ---
 
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-![](https://github-readme-streak-stats.herokuapp.com/?user=BilalSubhani&theme=tokyonight&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api?username=BilalSubhani&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=BilalSubhani&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-</div>
-
----
-
-## 🌟 GitHub Achievements & Metrics
+## GitHub Stats
 
 <div align="center">
 
-### 🏅 Developer Stats
-![Commits](https://img.shields.io/badge/Total_Commits-1000+-green?style=for-the-badge)
-![PRs](https://img.shields.io/badge/Pull_Requests-50+-orange?style=for-the-badge)
-![Issues](https://img.shields.io/badge/Issues_Solved-30+-red?style=for-the-badge)
-![Repositories](https://img.shields.io/badge/Public_Repos-25+-purple?style=for-the-badge)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=BilalSubhani&theme=tokyonight&hide_border=false)<br/>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=BilalSubhani&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=BilalSubhani&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-### 📈 Contribution Metrics
 ![Profile Views](https://komarev.com/ghpvc/?username=BilalSubhani&color=blueviolet&style=for-the-badge)
 ![GitHub followers](https://img.shields.io/github/followers/BilalSubhani?style=for-the-badge&color=blue)
 ![GitHub stars](https://img.shields.io/github/stars/BilalSubhani?style=for-the-badge&color=yellow)
 
-</div>
+<img src="./metrics/achievements.svg" alt="GitHub Achievements" />
 
----
+<img src="./metrics/isocalendar.svg" alt="Contribution Calendar" />
 
-## 🏆 GitHub Achievements
-
-<div align="center">
-
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=BilalSubhani&theme=tokyonight&no-frame=true&no-bg=false&margin-w=4&row=1)
-
-</div>
-
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-  
-[![Bilal's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=BilalSubhani&theme=tokyo-night&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BilalSubhani/BilalSubhani/output/github-snake-dark.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/BilalSubhani/BilalSubhani/output/github-snake.svg" />
+</picture>
 
 </div>
 
 ---
 
-## 🔝 Top Contributed Repositories
+## Let's Work Together
 
-<div align="center">
-  
-![Top Contributed Repos](https://github-contributor-stats.vercel.app/api?username=BilalSubhani&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
+I'm open to:
+- **Freelance projects**: scalable backends, voice AI and full-stack apps
+- **Technical consulting**: architecture, performance and scaling
+- **Mentoring**: helping developers grow their skills
 
-</div>
+The best way to reach me is by [email](mailto:bilalsubhanii@outlook.com) or on [LinkedIn](https://linkedin.com/in/bilal-subhani).
 
----
+> *"Code is like humor. When you have to explain it, it's bad."* – Cory House
 
-## 🤝 Let's Collaborate!
-
-<div align="center">
-
-### 💡 Open to Opportunities
-🚀 **Freelance Projects** - Enterprise solutions & consulting
-👥 **Open Source** - Contributing to meaningful projects  
-🎓 **Mentoring** - Helping developers grow their skills
-💼 **Job Opportunities** - Remote or Lahore-based positions
-
-### 📬 Reach Out For
-🔧 **Technical Consulting** - Architecture & best practices
-🏗️ **Project Collaboration** - Full-stack development
-📚 **Knowledge Sharing** - Workshops & tech talks
-🤝 **Networking** - Connect with fellow developers
-
-[![Schedule a Call](https://img.shields.io/badge/Schedule_a_Call-4285F4?style=for-the-badge&logo=google-calendar&logoColor=white)](+923054018401)
-[![Send Email](https://img.shields.io/badge/Send_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bilalsubhanii@outlook.com)
-
-</div>
-
----
-
-## 💭 Developer Wisdom
-
-<div align="center">
-
-![Random Dev Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
-</div>
-
----
-
-<div align="center">
-
-### 🤝 Let's Connect and Build Something Amazing Together!
-
-*"Code is like humor. When you have to explain it, it's bad."* – Cory House
-
-</div>
-
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" />
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" />
